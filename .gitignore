@@ -1,0 +1,26 @@
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Logs
+backend/logs
+backend/*.log
+
+# environment
+backend/.env
+frontend/.env
+
+# node_modules
+backend/node_modules
+frontend/node_modules
+
+# uploads
+backend/uploads
+
+# income & expense excel files
+backend/income_details.xlsx
+backend/expense_details.xlsx
+
+
